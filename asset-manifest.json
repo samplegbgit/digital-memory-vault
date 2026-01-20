@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/digital-memory-vault/static/css/main.b2c88a25.css",
+    "main.js": "/digital-memory-vault/static/js/main.6a5d8f90.js",
+    "index.html": "/digital-memory-vault/index.html",
+    "main.b2c88a25.css.map": "/digital-memory-vault/static/css/main.b2c88a25.css.map",
+    "main.6a5d8f90.js.map": "/digital-memory-vault/static/js/main.6a5d8f90.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b2c88a25.css",
+    "static/js/main.6a5d8f90.js"
+  ]
+}
